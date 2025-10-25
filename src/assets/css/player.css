@@ -1,0 +1,5 @@
+.controls-row:has(.vol-hover:hover) .hide-on-vol-hover {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(2px);
+}

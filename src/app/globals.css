@@ -1,0 +1,46 @@
+@import url('https://fonts.googleapis.com/css2?family=Kanit:wght@100;300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+:root {
+  --background: #F9FAFB;
+  --foreground: #000000;
+  --background-card: #FFFFFF;
+  --text-color-card: #000000;
+  --border-color: #E5E7EB;
+}
+
+[data-theme="dark"] {
+  --background: #151613;
+  --foreground: #ffffff;
+  --background-card: #282923;
+  --text-color-card: #FFFFFF;
+  --border-color: #363636;
+}
+
+/* @theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+} */
+
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Kanit", sans-serif !important;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  background: var(--background);
+  color: var(--foreground);
+  /* font-family: Arial, Helvetica, sans-serif; */
+}
+
+.bg-card-theme {
+  background: var(--background-card);
+  color: var(--text-color-card);
+}
+
+.border-theme {
+  border-color: var(--border-color);
+}
